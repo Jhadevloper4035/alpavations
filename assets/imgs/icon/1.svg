@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 292.17 291.82">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3 {
+        fill: none;
+        stroke: #7590bd;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-2 {
+        stroke-dasharray: 12;
+      }
+
+      .cls-3 {
+        stroke-width: 4px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <path class="cls-2" d="M31.46,2.31v146.64c0,60.76,51.6,110.01,115.26,110.01h0c62.96,0,114-48.71,114-108.81V.83"/>
+    <polyline class="cls-3" points="290.17 109.71 181.13 109.71 181.13 7.13"/>
+    <polyline class="cls-3" points="181.13 288.28 181.13 179.8 290.17 179.8"/>
+    <polyline class="cls-3" points="108.09 288.28 108.09 179.8 2 179.8"/>
+    <polyline class="cls-3" points="111.04 7.13 111.04 109.71 2 109.71"/>
+    <path class="cls-3" d="M159.72,288.67h-27.94C60.11,288.67,2,230.57,2,158.89V29.21L145.46,2.31l79.87,14.05,64.84,11.41v130.46c0,72.04-58.4,130.45-130.45,130.45Z"/>
+    <path class="cls-1" d="M72.24.5v155.73c0,41.59,33.72,75.31,75.31,75.31s75.31-33.72,75.31-75.31V.5H72.24Z"/>
+    <path class="cls-1" d="M289.68,166.03c0,69.19-64.29,125.29-143.6,125.29S2.49,235.22,2.49,166.03"/>
+    <polyline class="cls-1" points="222.85 .5 290.17 .5 290.17 27.76"/>
+    <polyline class="cls-1" points="72.69 .5 5.37 .5 5.37 27.76"/>
+  </g>
+</svg>
